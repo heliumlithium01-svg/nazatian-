@@ -1,0 +1,12 @@
+{
+  "name": "আপনি কত টুকু নাজাতিয়ান ?",
+  "short_name": "NAZATIAN",
+  "description": "মজার ছলে তৈরি বাংলা অ্যাসেসমেন্ট (অফিসিয়াল নয়)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#16834A",
+  "lang": "bn",
+  "icons": [{ "src": "assets/favicon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }]
+}
